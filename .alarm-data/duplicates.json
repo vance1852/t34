@@ -1,0 +1,165 @@
+[
+  [
+    {
+      "id": "patrol_alarms.jsonl:3:E101:1741993230000",
+      "timestamp": "2025-03-15T07:00:30+08:00",
+      "timestampMs": 1741993230000,
+      "device": "PLC-1",
+      "originalDevice": "PLC-1",
+      "alarmCode": "E101",
+      "severity": "critical",
+      "message": "Motor overtemperature",
+      "source": "patrol_alarms.jsonl"
+    }
+  ],
+  [
+    {
+      "id": "scada_alarms.json:0:E101:1741996800000",
+      "timestamp": "2025-03-15T08:00:00+08:00",
+      "timestampMs": 1741996800000,
+      "device": "PLC-1",
+      "originalDevice": "1号可编程逻辑控制器",
+      "alarmCode": "E101",
+      "severity": "critical",
+      "message": "Motor overtemperature",
+      "source": "scada_alarms.json"
+    },
+    {
+      "id": "patrol_alarms.jsonl:11:E101:1741996800000",
+      "timestamp": "2025-03-15T08:00:00+08:00",
+      "timestampMs": 1741996800000,
+      "device": "PLC-1",
+      "originalDevice": "PLC-1",
+      "alarmCode": "E101",
+      "severity": "critical",
+      "message": "Motor overtemperature",
+      "source": "patrol_alarms.jsonl"
+    },
+    {
+      "id": "plc_alarms.csv:3:E101:1741996830000",
+      "timestamp": "2025-03-15T08:00:30+08:00",
+      "timestampMs": 1741996830000,
+      "device": "PLC-1",
+      "originalDevice": "PLC-1",
+      "alarmCode": "E101",
+      "severity": "critical",
+      "message": "Motor overtemperature",
+      "source": "plc_alarms.csv"
+    },
+    {
+      "id": "scada_alarms.json:3:E101:1741996830000",
+      "timestamp": "2025-03-15T08:00:30+08:00",
+      "timestampMs": 1741996830000,
+      "device": "PLC-1",
+      "originalDevice": "1号可编程逻辑控制器",
+      "alarmCode": "E101",
+      "severity": "critical",
+      "message": "Motor overtemperature",
+      "source": "scada_alarms.json"
+    }
+  ],
+  [
+    {
+      "id": "scada_alarms.json:9:E101:1742000400000",
+      "timestamp": "2025-03-15T09:00:00+08:00",
+      "timestampMs": 1742000400000,
+      "device": "PLC-1",
+      "originalDevice": "1号可编程逻辑控制器",
+      "alarmCode": "E101",
+      "severity": "critical",
+      "message": "Motor overtemperature",
+      "source": "scada_alarms.json"
+    }
+  ],
+  [
+    {
+      "id": "scada_alarms.json:1:E102:1741996805000",
+      "timestamp": "2025-03-15T08:00:05+08:00",
+      "timestampMs": 1741996805000,
+      "device": "PLC-1",
+      "originalDevice": "1号可编程逻辑控制器",
+      "alarmCode": "E102",
+      "severity": "warning",
+      "message": "Vibration exceeded",
+      "source": "scada_alarms.json"
+    }
+  ],
+  [
+    {
+      "id": "scada_alarms.json:2:E201:1741996810000",
+      "timestamp": "2025-03-15T08:00:10+08:00",
+      "timestampMs": 1741996810000,
+      "device": "PLC-2",
+      "originalDevice": "2号可编程逻辑控制器",
+      "alarmCode": "E201",
+      "severity": "critical",
+      "message": "Pressure drop",
+      "source": "scada_alarms.json"
+    }
+  ],
+  [
+    {
+      "id": "scada_alarms.json:8:E201:1741998600000",
+      "timestamp": "2025-03-15T08:30:00+08:00",
+      "timestampMs": 1741998600000,
+      "device": "PLC-2",
+      "originalDevice": "2号可编程逻辑控制器",
+      "alarmCode": "E201",
+      "severity": "critical",
+      "message": "Pressure drop",
+      "source": "scada_alarms.json"
+    }
+  ],
+  [
+    {
+      "id": "scada_alarms.json:4:E202:1741996860000",
+      "timestamp": "2025-03-15T08:01:00+08:00",
+      "timestampMs": 1741996860000,
+      "device": "PLC-2",
+      "originalDevice": "2号可编程逻辑控制器",
+      "alarmCode": "E202",
+      "severity": "info",
+      "message": "Flow rate low",
+      "source": "scada_alarms.json"
+    }
+  ],
+  [
+    {
+      "id": "scada_alarms.json:5:E301:1741997100000",
+      "timestamp": "2025-03-15T08:05:00+08:00",
+      "timestampMs": 1741997100000,
+      "device": "PLC-3",
+      "originalDevice": "3号可编程逻辑控制器",
+      "alarmCode": "E301",
+      "severity": "critical",
+      "message": "Emergency stop triggered",
+      "source": "scada_alarms.json"
+    }
+  ],
+  [
+    {
+      "id": "scada_alarms.json:6:E302:1741997102000",
+      "timestamp": "2025-03-15T08:05:02+08:00",
+      "timestampMs": 1741997102000,
+      "device": "PLC-3",
+      "originalDevice": "3号可编程逻辑控制器",
+      "alarmCode": "E302",
+      "severity": "critical",
+      "message": "Power surge detected",
+      "source": "scada_alarms.json"
+    }
+  ],
+  [
+    {
+      "id": "scada_alarms.json:7:E103:1741997400000",
+      "timestamp": "2025-03-15T08:10:00+08:00",
+      "timestampMs": 1741997400000,
+      "device": "PLC-1",
+      "originalDevice": "1号可编程逻辑控制器",
+      "alarmCode": "E103",
+      "severity": "info",
+      "message": "Idle timeout",
+      "source": "scada_alarms.json"
+    }
+  ]
+]

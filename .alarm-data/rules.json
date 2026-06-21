@@ -1,0 +1,232 @@
+[
+  {
+    "antecedent": "E102",
+    "consequent": "E202",
+    "support": 2,
+    "confidence": 1,
+    "lift": 10.5,
+    "avgDelayMs": 55000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E102",
+    "consequent": "E301",
+    "support": 2,
+    "confidence": 1,
+    "lift": 10.5,
+    "avgDelayMs": 295000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E102",
+    "consequent": "E302",
+    "support": 2,
+    "confidence": 1,
+    "lift": 10.5,
+    "avgDelayMs": 297000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E202",
+    "consequent": "E301",
+    "support": 2,
+    "confidence": 1,
+    "lift": 10.5,
+    "avgDelayMs": 240000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E202",
+    "consequent": "E302",
+    "support": 2,
+    "confidence": 1,
+    "lift": 10.5,
+    "avgDelayMs": 242000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E301",
+    "consequent": "E302",
+    "support": 2,
+    "confidence": 1,
+    "lift": 10.5,
+    "avgDelayMs": 2000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E301",
+    "consequent": "E103",
+    "support": 2,
+    "confidence": 1,
+    "lift": 10.5,
+    "avgDelayMs": 300000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E302",
+    "consequent": "E103",
+    "support": 2,
+    "confidence": 1,
+    "lift": 10.5,
+    "avgDelayMs": 298000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E102",
+    "consequent": "E201",
+    "support": 2,
+    "confidence": 1,
+    "lift": 5.25,
+    "avgDelayMs": 5000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E201",
+    "consequent": "E202",
+    "support": 2,
+    "confidence": 0.5,
+    "lift": 5.25,
+    "avgDelayMs": 50000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E201",
+    "consequent": "E301",
+    "support": 2,
+    "confidence": 0.5,
+    "lift": 5.25,
+    "avgDelayMs": 290000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E201",
+    "consequent": "E302",
+    "support": 2,
+    "confidence": 0.5,
+    "lift": 5.25,
+    "avgDelayMs": 292000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E102",
+    "consequent": "E101",
+    "support": 2,
+    "confidence": 1,
+    "lift": 4.2,
+    "avgDelayMs": 300000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E202",
+    "consequent": "E101",
+    "support": 2,
+    "confidence": 1,
+    "lift": 4.2,
+    "avgDelayMs": 245000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E301",
+    "consequent": "E101",
+    "support": 2,
+    "confidence": 1,
+    "lift": 4.2,
+    "avgDelayMs": 5000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E302",
+    "consequent": "E101",
+    "support": 2,
+    "confidence": 1,
+    "lift": 4.2,
+    "avgDelayMs": 3000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E101",
+    "consequent": "E102",
+    "support": 2,
+    "confidence": 0.4,
+    "lift": 4.2,
+    "avgDelayMs": 5000,
+    "transitionCount": 2,
+    "isDirectionSafe": false
+  },
+  {
+    "antecedent": "E101",
+    "consequent": "E202",
+    "support": 2,
+    "confidence": 0.4,
+    "lift": 4.2,
+    "avgDelayMs": 60000,
+    "transitionCount": 2,
+    "isDirectionSafe": false
+  },
+  {
+    "antecedent": "E101",
+    "consequent": "E301",
+    "support": 2,
+    "confidence": 0.4,
+    "lift": 4.2,
+    "avgDelayMs": 300000,
+    "transitionCount": 2,
+    "isDirectionSafe": false
+  },
+  {
+    "antecedent": "E101",
+    "consequent": "E103",
+    "support": 2,
+    "confidence": 0.4,
+    "lift": 4.2,
+    "avgDelayMs": 295000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E101",
+    "consequent": "E401",
+    "support": 2,
+    "confidence": 0.4,
+    "lift": 4.2,
+    "avgDelayMs": 1000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E201",
+    "consequent": "E101",
+    "support": 2,
+    "confidence": 0.5,
+    "lift": 2.1,
+    "avgDelayMs": 295000,
+    "transitionCount": 2,
+    "isDirectionSafe": true
+  },
+  {
+    "antecedent": "E101",
+    "consequent": "E201",
+    "support": 2,
+    "confidence": 0.4,
+    "lift": 2.1,
+    "avgDelayMs": 10000,
+    "transitionCount": 2,
+    "isDirectionSafe": false
+  }
+]

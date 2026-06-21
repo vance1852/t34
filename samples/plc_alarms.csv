@@ -1,0 +1,14 @@
+timestamp,equipment,alarm_code,severity,message
+2025-03-15T08:00:00+08:00,PLC-1,E101,high,Motor overtemperature
+2025-03-15T08:00:05+08:00,PLC-1,E102,medium,Vibration exceeded
+2025-03-15T08:00:10+08:00,PLC-2,E201,high,Pressure drop
+2025-03-15T08:00:30+08:00,PLC-1,E101,high,Motor overtemperature
+2025-03-15T08:01:00+08:00,PLC-2,E202,low,Flow rate low
+2025-03-15T08:05:00+08:00,PLC-3,E301,critical,Emergency stop triggered
+2025-03-15T08:05:02+08:00,PLC-3,E302,high,Power surge detected
+2025-03-15T08:05:05+08:00,PLC-1,E101,high,Motor overtemperature
+2025-03-15T08:10:00+08:00,PLC-1,E103,low,Idle timeout
+2025-03-15T08:30:00+08:00,PLC-2,E201,high,Pressure drop
+INVALID ROW HERE
+2025-03-15T09:00:00+08:00,PLC-1,E101,high,Motor overtemperature
+2025-03-15T09:00:01+08:00,PLC-4,E401,medium,Communication fault

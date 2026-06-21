@@ -1,0 +1,39 @@
+{
+  "name": "t34",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "bin": {
+    "alarm-cli": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/cli.ts",
+    "test": "jest --verbose"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vance1852/t34.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vance1852/t34/issues"
+  },
+  "homepage": "https://github.com/vance1852/t34#readme",
+  "description": "",
+  "dependencies": {
+    "commander": "^15.0.0",
+    "csv-parse": "^7.0.0",
+    "dayjs": "^1.11.21"
+  },
+  "devDependencies": {
+    "@types/csv-parse": "^1.1.12",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.0.0",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}

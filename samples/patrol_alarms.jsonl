@@ -1,0 +1,13 @@
+{"ts":"2025-03-15T08:00:00.000+09:00","equip":"PLC-1","code":"E101","priority":"P1","msg":"Motor overtemperature"}
+{"ts":"2025-03-15T08:00:05.000+09:00","equip":"PLC-1","code":"E102","priority":"P2","msg":"Vibration exceeded"}
+{"ts":"2025-03-15T08:00:10.000+09:00","equip":"PLC-2","code":"E201","priority":"P1","msg":"Pressure drop"}
+{"ts":"2025-03-15T08:00:30.000+09:00","equip":"PLC-1","code":"E101","priority":"P1","msg":"Motor overtemperature"}
+{"ts":"2025-03-15T08:01:00.000+09:00","equip":"PLC-2","code":"E202","priority":"P3","msg":"Flow rate low"}
+{"ts":"2025-03-15T08:05:00.000+09:00","equip":"PLC-3","code":"E301","priority":"P0","msg":"Emergency stop triggered"}
+{"ts":"2025-03-15T08:05:02.000+09:00","equip":"PLC-3","code":"E302","priority":"P1","msg":"Power surge detected"}
+{"ts":"2025-03-15T08:05:05.000+09:00","equip":"PLC-1","code":"E101","priority":"P1","msg":"Motor overtemperature"}
+{"ts":"2025-03-15T08:10:00.000+09:00","equip":"PLC-1","code":"E103","priority":"P3","msg":"Idle timeout"}
+{"ts":"2025-03-15T08:30:00.000+09:00","equip":"PLC-2","code":"E201","priority":"P1","msg":"Pressure drop"}
+{"ts":"INVALID_TIMESTAMP","equip":"PLC-5","code":"E501","priority":"P1","msg":"Corrupt row"}
+{"ts":"2025-03-15T09:00:00.000+09:00","equip":"PLC-1","code":"E101","priority":"P1","msg":"Motor overtemperature"}
+{"ts":"2025-03-15T09:00:01.000+09:00","equip":"PLC-4","code":"E401","priority":"P2","msg":"Communication fault"}

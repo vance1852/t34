@@ -1,0 +1,233 @@
+[
+  {
+    "id": "patrol_alarms.jsonl:0:E101:1741993200000",
+    "timestamp": "2025-03-15T07:00:00+08:00",
+    "timestampMs": 1741993200000,
+    "device": "PLC-1",
+    "originalDevice": "PLC-1",
+    "alarmCode": "E101",
+    "severity": "critical",
+    "message": "Motor overtemperature",
+    "source": "patrol_alarms.jsonl"
+  },
+  {
+    "id": "patrol_alarms.jsonl:1:E102:1741993205000",
+    "timestamp": "2025-03-15T07:00:05+08:00",
+    "timestampMs": 1741993205000,
+    "device": "PLC-1",
+    "originalDevice": "PLC-1",
+    "alarmCode": "E102",
+    "severity": "warning",
+    "message": "Vibration exceeded",
+    "source": "patrol_alarms.jsonl"
+  },
+  {
+    "id": "patrol_alarms.jsonl:2:E201:1741993210000",
+    "timestamp": "2025-03-15T07:00:10+08:00",
+    "timestampMs": 1741993210000,
+    "device": "PLC-2",
+    "originalDevice": "PLC-2",
+    "alarmCode": "E201",
+    "severity": "critical",
+    "message": "Pressure drop",
+    "source": "patrol_alarms.jsonl"
+  },
+  {
+    "id": "patrol_alarms.jsonl:4:E202:1741993260000",
+    "timestamp": "2025-03-15T07:01:00+08:00",
+    "timestampMs": 1741993260000,
+    "device": "PLC-2",
+    "originalDevice": "PLC-2",
+    "alarmCode": "E202",
+    "severity": "info",
+    "message": "Flow rate low",
+    "source": "patrol_alarms.jsonl"
+  },
+  {
+    "id": "patrol_alarms.jsonl:5:E301:1741993500000",
+    "timestamp": "2025-03-15T07:05:00+08:00",
+    "timestampMs": 1741993500000,
+    "device": "PLC-3",
+    "originalDevice": "PLC-3",
+    "alarmCode": "E301",
+    "severity": "critical",
+    "message": "Emergency stop triggered",
+    "source": "patrol_alarms.jsonl"
+  },
+  {
+    "id": "patrol_alarms.jsonl:6:E302:1741993502000",
+    "timestamp": "2025-03-15T07:05:02+08:00",
+    "timestampMs": 1741993502000,
+    "device": "PLC-3",
+    "originalDevice": "PLC-3",
+    "alarmCode": "E302",
+    "severity": "critical",
+    "message": "Power surge detected",
+    "source": "patrol_alarms.jsonl"
+  },
+  {
+    "id": "patrol_alarms.jsonl:7:E101:1741993505000",
+    "timestamp": "2025-03-15T07:05:05+08:00",
+    "timestampMs": 1741993505000,
+    "device": "PLC-1",
+    "originalDevice": "PLC-1",
+    "alarmCode": "E101",
+    "severity": "critical",
+    "message": "Motor overtemperature",
+    "source": "patrol_alarms.jsonl"
+  },
+  {
+    "id": "patrol_alarms.jsonl:8:E103:1741993800000",
+    "timestamp": "2025-03-15T07:10:00+08:00",
+    "timestampMs": 1741993800000,
+    "device": "PLC-1",
+    "originalDevice": "PLC-1",
+    "alarmCode": "E103",
+    "severity": "info",
+    "message": "Idle timeout",
+    "source": "patrol_alarms.jsonl"
+  },
+  {
+    "id": "patrol_alarms.jsonl:9:E201:1741995000000",
+    "timestamp": "2025-03-15T07:30:00+08:00",
+    "timestampMs": 1741995000000,
+    "device": "PLC-2",
+    "originalDevice": "PLC-2",
+    "alarmCode": "E201",
+    "severity": "critical",
+    "message": "Pressure drop",
+    "source": "patrol_alarms.jsonl"
+  },
+  {
+    "id": "plc_alarms.csv:0:E101:1741996800000",
+    "timestamp": "2025-03-15T08:00:00+08:00",
+    "timestampMs": 1741996800000,
+    "device": "PLC-1",
+    "originalDevice": "PLC-1",
+    "alarmCode": "E101",
+    "severity": "critical",
+    "message": "Motor overtemperature",
+    "source": "patrol_alarms.jsonl,plc_alarms.csv,scada_alarms.json"
+  },
+  {
+    "id": "patrol_alarms.jsonl:12:E401:1741996801000",
+    "timestamp": "2025-03-15T08:00:01+08:00",
+    "timestampMs": 1741996801000,
+    "device": "PLC-4",
+    "originalDevice": "PLC-4",
+    "alarmCode": "E401",
+    "severity": "warning",
+    "message": "Communication fault",
+    "source": "patrol_alarms.jsonl"
+  },
+  {
+    "id": "plc_alarms.csv:1:E102:1741996805000",
+    "timestamp": "2025-03-15T08:00:05+08:00",
+    "timestampMs": 1741996805000,
+    "device": "PLC-1",
+    "originalDevice": "PLC-1",
+    "alarmCode": "E102",
+    "severity": "warning",
+    "message": "Vibration exceeded",
+    "source": "plc_alarms.csv,scada_alarms.json"
+  },
+  {
+    "id": "plc_alarms.csv:2:E201:1741996810000",
+    "timestamp": "2025-03-15T08:00:10+08:00",
+    "timestampMs": 1741996810000,
+    "device": "PLC-2",
+    "originalDevice": "PLC-2",
+    "alarmCode": "E201",
+    "severity": "critical",
+    "message": "Pressure drop",
+    "source": "plc_alarms.csv,scada_alarms.json"
+  },
+  {
+    "id": "plc_alarms.csv:4:E202:1741996860000",
+    "timestamp": "2025-03-15T08:01:00+08:00",
+    "timestampMs": 1741996860000,
+    "device": "PLC-2",
+    "originalDevice": "PLC-2",
+    "alarmCode": "E202",
+    "severity": "info",
+    "message": "Flow rate low",
+    "source": "plc_alarms.csv,scada_alarms.json"
+  },
+  {
+    "id": "plc_alarms.csv:5:E301:1741997100000",
+    "timestamp": "2025-03-15T08:05:00+08:00",
+    "timestampMs": 1741997100000,
+    "device": "PLC-3",
+    "originalDevice": "PLC-3",
+    "alarmCode": "E301",
+    "severity": "critical",
+    "message": "Emergency stop triggered",
+    "source": "plc_alarms.csv,scada_alarms.json"
+  },
+  {
+    "id": "plc_alarms.csv:6:E302:1741997102000",
+    "timestamp": "2025-03-15T08:05:02+08:00",
+    "timestampMs": 1741997102000,
+    "device": "PLC-3",
+    "originalDevice": "PLC-3",
+    "alarmCode": "E302",
+    "severity": "critical",
+    "message": "Power surge detected",
+    "source": "plc_alarms.csv,scada_alarms.json"
+  },
+  {
+    "id": "plc_alarms.csv:7:E101:1741997105000",
+    "timestamp": "2025-03-15T08:05:05+08:00",
+    "timestampMs": 1741997105000,
+    "device": "PLC-1",
+    "originalDevice": "PLC-1",
+    "alarmCode": "E101",
+    "severity": "critical",
+    "message": "Motor overtemperature",
+    "source": "plc_alarms.csv"
+  },
+  {
+    "id": "plc_alarms.csv:8:E103:1741997400000",
+    "timestamp": "2025-03-15T08:10:00+08:00",
+    "timestampMs": 1741997400000,
+    "device": "PLC-1",
+    "originalDevice": "PLC-1",
+    "alarmCode": "E103",
+    "severity": "info",
+    "message": "Idle timeout",
+    "source": "plc_alarms.csv,scada_alarms.json"
+  },
+  {
+    "id": "plc_alarms.csv:9:E201:1741998600000",
+    "timestamp": "2025-03-15T08:30:00+08:00",
+    "timestampMs": 1741998600000,
+    "device": "PLC-2",
+    "originalDevice": "PLC-2",
+    "alarmCode": "E201",
+    "severity": "critical",
+    "message": "Pressure drop",
+    "source": "plc_alarms.csv,scada_alarms.json"
+  },
+  {
+    "id": "plc_alarms.csv:11:E101:1742000400000",
+    "timestamp": "2025-03-15T09:00:00+08:00",
+    "timestampMs": 1742000400000,
+    "device": "PLC-1",
+    "originalDevice": "PLC-1",
+    "alarmCode": "E101",
+    "severity": "critical",
+    "message": "Motor overtemperature",
+    "source": "plc_alarms.csv,scada_alarms.json"
+  },
+  {
+    "id": "plc_alarms.csv:12:E401:1742000401000",
+    "timestamp": "2025-03-15T09:00:01+08:00",
+    "timestampMs": 1742000401000,
+    "device": "PLC-4",
+    "originalDevice": "PLC-4",
+    "alarmCode": "E401",
+    "severity": "warning",
+    "message": "Communication fault",
+    "source": "plc_alarms.csv"
+  }
+]

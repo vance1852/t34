@@ -1,0 +1,72 @@
+[
+  {
+    "time": "2025-03-15T00:00:00Z",
+    "device_name": "1号可编程逻辑控制器",
+    "alarmId": "E101",
+    "level": "critical",
+    "description": "Motor overtemperature"
+  },
+  {
+    "time": "2025-03-15T00:00:05Z",
+    "device_name": "1号可编程逻辑控制器",
+    "alarmId": "E102",
+    "level": "warning",
+    "description": "Vibration exceeded"
+  },
+  {
+    "time": "2025-03-15T00:00:10Z",
+    "device_name": "2号可编程逻辑控制器",
+    "alarmId": "E201",
+    "level": "critical",
+    "description": "Pressure drop"
+  },
+  {
+    "time": "2025-03-15T00:00:30Z",
+    "device_name": "1号可编程逻辑控制器",
+    "alarmId": "E101",
+    "level": "critical",
+    "description": "Motor overtemperature"
+  },
+  {
+    "time": "2025-03-15T00:01:00Z",
+    "device_name": "2号可编程逻辑控制器",
+    "alarmId": "E202",
+    "level": "info",
+    "description": "Flow rate low"
+  },
+  {
+    "time": "2025-03-15T00:05:00Z",
+    "device_name": "3号可编程逻辑控制器",
+    "alarmId": "E301",
+    "level": "critical",
+    "description": "Emergency stop triggered"
+  },
+  {
+    "time": "2025-03-15T00:05:02Z",
+    "device_name": "3号可编程逻辑控制器",
+    "alarmId": "E302",
+    "level": "critical",
+    "description": "Power surge detected"
+  },
+  {
+    "time": "2025-03-15T00:10:00Z",
+    "device_name": "1号可编程逻辑控制器",
+    "alarmId": "E103",
+    "level": "info",
+    "description": "Idle timeout"
+  },
+  {
+    "time": "2025-03-15T00:30:00Z",
+    "device_name": "2号可编程逻辑控制器",
+    "alarmId": "E201",
+    "level": "critical",
+    "description": "Pressure drop"
+  },
+  {
+    "time": "2025-03-15T01:00:00Z",
+    "device_name": "1号可编程逻辑控制器",
+    "alarmId": "E101",
+    "level": "critical",
+    "description": "Motor overtemperature"
+  }
+]

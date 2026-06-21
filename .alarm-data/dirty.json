@@ -1,0 +1,22 @@
+[
+  {
+    "raw": {
+      "timestamp": "INVALID ROW HERE"
+    },
+    "source": "plc_alarms.csv",
+    "reason": "Invalid or missing timestamp",
+    "lineIndex": 10
+  },
+  {
+    "raw": {
+      "ts": "INVALID_TIMESTAMP",
+      "equip": "PLC-5",
+      "code": "E501",
+      "priority": "P1",
+      "msg": "Corrupt row"
+    },
+    "source": "patrol_alarms.jsonl",
+    "reason": "Invalid or missing timestamp",
+    "lineIndex": 10
+  }
+]
